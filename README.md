@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Rudra Pratap Singh
 
-<!--
-**rudrapsingh01/rudrapsingh01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MCA student at Galgotias University, Greater Noida, specialising in Computer Networking & Cybersecurity.
 
-Here are some ideas to get you started:
+- Background: BCA graduate with a 6-month internship building an AI-powered medical report analysis system (Python, FastAPI, TensorFlow, MySQL)
+- Currently learning: networking fundamentals, Linux, and security operations
+- Building towards: SOC Analyst / Network Security roles
+- Interests: log analysis, network traffic analysis, security automation with Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects in progress
+- Home SOC lab with documented investigations
+- Phishing email analysis write-ups
+- Network traffic analysis with Wireshark
+- Python log analyser for brute-force detection
+
+LinkedIn: https://www.linkedin.com/in/rudra01
