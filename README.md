@@ -7,6 +7,10 @@ MCA student at Galgotias University, Greater Noida, specialising in Computer Net
 - Building towards: SOC Analyst / Network Security roles
 - Interests: log analysis, network traffic analysis, security automation with Python
 
+## Featured project
+
+- [Doctor Assist](https://github.com/rudrapsingh01/doctor-assist) — AI-powered diagnostic support system built during my internship: OCR report extraction, CNN image analysis and NLP text analysis behind a FastAPI backend with MySQL storage and PDF report generation.
+
 ## Projects in progress
 - Home SOC lab with documented investigations
 - Phishing email analysis write-ups
